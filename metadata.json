@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina Luxe E-Commerce",
+  "description": "A premium, production-ready full-stack e-commerce application featuring integrated customer and admin panels with complex state management, authentication simulation, and a modern responsive UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
